@@ -6,6 +6,26 @@ Where do work orders spend time, and which ones deserve a supervisor's attention
 
 > All results are illustrative. The demonstration data is unsuitable for evaluating teams, sites or financial performance.
 
+## Report preview
+
+All three pages use **demo data**. Select a page to open the full-resolution PNG.
+
+[![Executive summary, management review and stage durations](screenshots/report-1.png)](screenshots/report-1.png)
+
+<details>
+<summary>Page 2 · Work order lifecycle and status history</summary>
+
+[![Lifecycle and workflow details](screenshots/report-2.png)](screenshots/report-2.png)
+
+</details>
+
+<details>
+<summary>Page 3 · Transitions, repeat repairs and follow-up actions</summary>
+
+[![Transition counts, rework analysis and suggested actions](screenshots/report-3.png)](screenshots/report-3.png)
+
+</details>
+
 ## Explore the report
 
 - [Case study and 90-day pilot](docs/Case-Study.md) — interpret 69 demonstration orders and four review flags.
@@ -34,4 +54,4 @@ Order B should show four changes and repeated holds. Approval accounts for 18 of
 
 ## Scope
 
-The original report uses Maximo work orders and status history. This public edition contains an independent educational example and documentation. It excludes the deployment template, branded exports, customer identifiers and database configuration.
+The original report uses Maximo work orders and status history. This public edition contains an independent educational example and documentation. It excludes the deployment template, branded exports, production data and database configuration.
